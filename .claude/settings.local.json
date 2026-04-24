@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\\\\nodejs\", \"C:\\\\Program Files \\(x86\\)\\\\nodejs\", \"$env:LOCALAPPDATA\\\\Programs\\\\nodejs\" -Filter \"node.exe\" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName)",
+      "PowerShell(Set-Location \"c:\\\\Users\\\\pc\\\\Projets\\\\test2\"; Start-Process -FilePath \"C:\\\\Program Files\\\\nodejs\\\\node.exe\" -ArgumentList \"server.js\" -WorkingDirectory \"c:\\\\Users\\\\pc\\\\Projets\\\\test2\" -WindowStyle Hidden; Start-Sleep -Seconds 2; try { \\(Invoke-WebRequest -Uri \"http://localhost:3000/api/persons\" -UseBasicParsing\\).StatusCode } catch { \"Erreur: $_\" })"
+    ]
+  }
+}

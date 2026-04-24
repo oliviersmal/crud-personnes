@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liste — CRUD Personnes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="nav-link">Encoder</a>
+    <a href="/list.html" class="nav-link active">Liste</a>
+  </nav>
+
+  <main>
+    <div class="card">
+      <div class="list-header">
+        <h1>Liste des personnes</h1>
+        <span id="count-badge">0</span>
+      </div>
+
+      <table id="persons-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Email</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="persons-body"></tbody>
+      </table>
+
+      <p id="empty-msg" class="empty-msg hidden">Aucune personne enregistrée.</p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
